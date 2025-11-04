@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divya D - Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Divya D</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#internships" class="nav-link">Internships</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <h1 class="hero-title">
+                Hi, I'm <span class="gradient-text">Divya</span>
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                Computer Science Engineering Student | Passionate About Technology and Innovation
+            </p>
+            <div class="animated-text" data-aos="fade-up" data-aos-delay="400">
+                <span class="text-cycle">Build. Design. Deploy. Repeat.</span>
+            </div>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="600">
+                <button class="resume-btn" onclick="viewResume()">
+                    <span class="btn-icon">📄</span>
+                    View Resume
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-content" data-aos="fade-up" data-aos-delay="200">
+                <div class="glass-card">
+                    <p>To obtain an opportunity where I can apply my Computer Science engineering knowledge and
+                        problem-solving skills to design scalable solutions and contribute to impactful projects. I aim
+                        to grow while leveraging my technical expertise, analytical thinking, and collaborative mindset
+                        to add value to organizational success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card skill-card">
+                        <h3>Frontend</h3>
+                        <div class="skill-items">
+                            <span class="skill-item">HTML</span>
+                            <span class="skill-item">CSS</span>
+                            <span class="skill-item">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card skill-card">
+                        <h3>Backend</h3>
+                        <div class="skill-items">
+                            <span class="skill-item">C++</span>
+                            <span class="skill-item">Java</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card skill-card">
+                        <h3>Database</h3>
+                        <div class="skill-items">
+                            <span class="skill-item">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
+                    <div class="glass-card skill-card">
+                        <h3>Problem Solving</h3>
+                        <div class="skill-items">
+                            <span class="skill-item">LeetCode 150+</span>
+                            <span class="skill-item">Algorithms</span>
+                            <span class="skill-item">Data Structures</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="500">
+                    <div class="glass-card skill-card">
+                        <h3>Soft Skills</h3>
+                        <div class="skill-items">
+                            <span class="skill-item">Team Collaboration</span>
+                            <span class="skill-item">Communication</span>
+                            <span class="skill-item">Time Management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card">
+                        <div class="project-icon">🌐</div>
+                        <h3>Dark Mode Toggle Website</h3>
+                        <p>A beginner-friendly website with dark/light theme toggle feature. Built with HTML, CSS, and
+                            JavaScript, demonstrating front-end interaction skills and responsive design principles.</p>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card">
+                        <div class="project-icon">💼</div>
+                        <h3>Alumni Association Web Portal</h3>
+                        <p>An alumni engagement platform to manage networking, events, and strengthen college-alumni
+                            relations. Features user registration, event management, and interactive communication tools
+                            with database integration.</p>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card">
+                        <div class="project-icon">💊</div>
+                        <h3>ReMedi-Pay</h3>
+                        <p>A web platform for affordable medicine resale, ensuring accessibility for those in need.
+                            Features secure user authentication, medicine listing, browsing, and purchase verification
+                            with transparent pricing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internships Section -->
+    <section id="internships" class="internships">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Internships</h2>
+            <div class="internships-grid">
+                <div class="internship-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card">
+                        <div class="internship-icon">💼</div>
+                        <h3>Full Stack Development Intern</h3>
+                        <p class="company">Big Bucks Innovation Private Limited</p>
+                        <p class="duration">2025</p>
+                        <p class="description">Gained hands-on experience in building and integrating front-end and
+                            back-end systems. Worked on real-world projects involving modern web technologies and
+                            learned industry best practices for full-stack development.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Achievements</h2>
+            <div class="achievements-timeline">
+                <div class="achievement-item" data-aos="fade-right" data-aos-delay="100">
+                    <div class="glass-card">
+                        <div class="achievement-icon">🏆</div>
+                        <h3>ICT Academy Hackathon 2025</h3>
+                        <p>Finalist - Salem</p>
+                    </div>
+                </div>
+                <div class="achievement-item" data-aos="fade-left" data-aos-delay="200">
+                    <div class="glass-card">
+                        <div class="achievement-icon">🚗</div>
+                        <h3>UYIR Road Safety Hackathon 2025</h3>
+                        <p>Participant</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item" data-aos="fade-left" data-aos-delay="400">
+                    <div class="glass-card">
+                        <div class="achievement-icon">💻</div>
+                        <h3>LeetCode Problems</h3>
+                        <p>Solved 150+ problems, showcasing problem-solving and algorithmic thinking</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Certifications</h2>
+            <div class="certifications-grid">
+                <div class="certification-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card">
+                        <div class="cert-icon">🎓</div>
+                        <h3>NPTEL Certifications</h3>
+                        <div class="cert-list">
+                            <div class="cert-item">
+                                <span class="cert-name">IoT</span>
+                                <span class="cert-grade">Elite + Silver</span>
+                            </div>
+                            <div class="cert-item">
+                                <span class="cert-name">Privacy & Security in Online Social Media</span>
+                                <span class="cert-grade">Elite + Silver</span>
+                            </div>
+                            <div class="cert-item">
+                                <span class="cert-name">Industry 4.0 & Industrial IoT</span>
+                                <span class="cert-grade">Elite + Silver</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="certification-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card">
+                        <div class="cert-icon">🌐</div>
+                        <h3>Cisco Networking Academy</h3>
+                        <div class="cert-list">
+                            <div class="cert-item">
+                                <span class="cert-name">CCNA: Introduction to Networks</span>
+                            </div>
+                            <div class="cert-item">
+                                <span class="cert-name">Introduction to Cybersecurity</span>
+                            </div>
+                            <div class="cert-item">
+                                <span class="cert-name">Introduction to Modern AI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="certification-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card">
+                        <div class="cert-icon">💼</div>
+                        <h3>Infosys Springboard</h3>
+                        <div class="cert-list">
+                            <div class="cert-item">
+                                <span class="cert-name">Front-End Web Developer</span>
+                            </div>
+                            <div class="cert-item">
+                                <span class="cert-name">Programming Using Java</span>
+                            </div>
+                            <div class="cert-item">
+                                <span class="cert-name">C++ Fundamentals</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="certification-category" data-aos="fade-up" data-aos-delay="400">
+                    <div class="glass-card">
+                        <div class="cert-icon">⌨️</div>
+                        <h3>Additional Certifications</h3>
+                        <div class="cert-list">
+                            <div class="cert-item">
+                                <span class="cert-name">Typewriting (English)</span>
+                                <span class="cert-grade">Certified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Education</h2>
+            <div class="education-grid">
+                <div class="education-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card">
+                        <div class="education-icon">🎓</div>
+                        <h3>Easwari Engineering College</h3>
+                        <p class="degree">B.E. Computer Science Engineering</p>
+                        <p class="duration">2023 – 2027</p>
+                        <p class="grade">CGPA: 9.19</p>
+                    </div>
+                </div>
+                <div class="education-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card">
+                        <div class="education-icon">📚</div>
+                        <h3>Morning Star MHSS</h3>
+                        <p class="degree">Higher Secondary Certificate</p>
+                        <p class="duration">2023</p>
+                        <p class="grade">88.8%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+            <div class="contact-intro" data-aos="fade-up" data-aos-delay="100">
+                <div class="glass-card">
+                    <p class="contact-message">Feel free to contact me anytime! I'm always open to discussing new
+                        opportunities, collaborations, or just having a friendly chat about technology and development.
+                    </p>
+                </div>
+            </div>
+            <div class="contact-info" data-aos="fade-up" data-aos-delay="200">
+                <div class="contact-item">
+                    <div class="glass-card contact-card">
+                        <span class="contact-icon">📧</span>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:divyasridinakaran@gmail.com">divyasridinakaran@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="glass-card contact-card">
+                        <span class="contact-icon">📱</span>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <a href="tel:+919962278003">+91 9962278003</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="glass-card contact-card">
+                        <span class="contact-icon">💼</span>
+                        <div class="contact-details">
+                            <h3>LinkedIn</h3>
+                            <a href="https://www.linkedin.com/in/divya-d-9b9990330" target="_blank"
+                                rel="noopener noreferrer"
+                                onclick="window.open('https://www.linkedin.com/in/divya-d-9b9990330', '_blank'); return false;">Connect
+                                with me</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="glass-card contact-card">
+                        <span class="contact-icon">📍</span>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <span>Chennai, India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Divya D — Designed and Developed with Passion.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <button class="floating-btn" onclick="scrollToTop()" title="Back to Top">↑</button>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
