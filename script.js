@@ -1,5 +1,5 @@
 // Initialize AOS (Animate On Scroll)
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     AOS.init({
         duration: 1000,
         easing: 'ease-in-out',
@@ -23,7 +23,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // Navbar background change on scroll
-window.addEventListener('scroll', function() {
+window.addEventListener('scroll', function () {
     const navbar = document.querySelector('.navbar');
     if (window.scrollY > 100) {
         navbar.style.background = 'rgba(255, 255, 255, 0.95)';
@@ -42,7 +42,7 @@ let currentIndex = 0;
 function cycleText() {
     textCycle.style.opacity = '0';
     textCycle.style.transform = 'translateY(20px)';
-    
+
     setTimeout(() => {
         currentIndex = (currentIndex + 1) % texts.length;
         textCycle.textContent = texts[currentIndex];
@@ -69,32 +69,35 @@ function createFloatingShapes() {
 
 createFloatingShapes();
 
-// Form submission handler
-document.querySelector('form').addEventListener('submit', function(e) {
-    e.preventDefault();
-    
-    const submitBtn = document.querySelector('.submit-btn');
-    const originalText = submitBtn.textContent;
-    
-    // Show loading state
-    submitBtn.textContent = 'Sending...';
-    submitBtn.style.background = 'linear-gradient(45deg, #4facfe, #00f2fe)';
-    
-    // Simulate form submission
-    setTimeout(() => {
-        submitBtn.textContent = 'Message Sent!';
-        submitBtn.style.background = 'linear-gradient(45deg, #56ab2f, #a8e6cf)';
-        
-        // Reset form
-        this.reset();
-        
-        // Reset button after 3 seconds
+// Form submission handler (only if form exists)
+const contactForm = document.querySelector('form');
+if (contactForm) {
+    contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        const submitBtn = document.querySelector('.submit-btn');
+        const originalText = submitBtn.textContent;
+
+        // Show loading state
+        submitBtn.textContent = 'Sending...';
+        submitBtn.style.background = 'linear-gradient(45deg, #4facfe, #00f2fe)';
+
+        // Simulate form submission
         setTimeout(() => {
-            submitBtn.textContent = originalText;
-            submitBtn.style.background = 'linear-gradient(45deg, #6366f1, #8b5cf6)';
-        }, 3000);
-    }, 2000);
-});
+            submitBtn.textContent = 'Message Sent!';
+            submitBtn.style.background = 'linear-gradient(45deg, #56ab2f, #a8e6cf)';
+
+            // Reset form
+            this.reset();
+
+            // Reset button after 3 seconds
+            setTimeout(() => {
+                submitBtn.textContent = originalText;
+                submitBtn.style.background = 'linear-gradient(45deg, #6366f1, #8b5cf6)';
+            }, 3000);
+        }, 2000);
+    });
+}
 
 // Scroll to top function
 function scrollToTop() {
@@ -114,10 +117,10 @@ function toggleTheme() {
 }
 
 // Add parallax effect to floating shapes
-window.addEventListener('scroll', function() {
+window.addEventListener('scroll', function () {
     const scrolled = window.pageYOffset;
     const shapes = document.querySelectorAll('.shape');
-    
+
     shapes.forEach((shape, index) => {
         const speed = 0.5 + (index * 0.1);
         const yPos = -(scrolled * speed);
@@ -129,7 +132,7 @@ window.addEventListener('scroll', function() {
 function typeWriter(element, text, speed = 50) {
     let i = 0;
     element.innerHTML = '';
-    
+
     function type() {
         if (i < text.length) {
             element.innerHTML += text.charAt(i);
@@ -137,12 +140,12 @@ function typeWriter(element, text, speed = 50) {
             setTimeout(type, speed);
         }
     }
-    
+
     type();
 }
 
 // Initialize typing effect after page load
-window.addEventListener('load', function() {
+window.addEventListener('load', function () {
     setTimeout(() => {
         const subtitle = document.querySelector('.hero-subtitle');
         const originalText = subtitle.textContent;
@@ -156,7 +159,7 @@ const observerOptions = {
     rootMargin: '0px 0px -50px 0px'
 };
 
-const observer = new IntersectionObserver(function(entries) {
+const observer = new IntersectionObserver(function (entries) {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
             entry.target.classList.add('animate-in');
@@ -193,5 +196,22 @@ function viewResume() {
     } catch (error) {
         console.error('Error opening resume:', error);
         alert('Error opening resume. Please check if the PDF file exists.');
+    }
+}
+
+// View Project function
+function viewProject(projectName) {
+    const projectLinks = {
+        'dark-mode': 'https://github.com/Divya82005/Dark-Mode-Toggle-Website',
+        'alumni': 'https://github.com/Divya82005/Alumni-Assocation-Platform',
+        'remedi-pay': 'https://github.com/Divya82005/Remedi-pay'
+    };
+
+    const url = projectLinks[projectName];
+
+    if (url) {
+        window.open(url, '_blank');
+    } else {
+        alert('Project link coming soon!');
     }
 }

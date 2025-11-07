@@ -203,12 +203,7 @@ body {
 }
 
 .gradient-text {
-    background: linear-gradient(45deg, #6366f1, #8b5cf6, #ec4899, #f59e0b);
-    background-size: 400% 400%;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    animation: gradientShift 3s ease infinite;
+    color: #ec4899;
 }
 
 .hero-subtitle {
@@ -364,6 +359,28 @@ section {
     color: #475569;
     line-height: 1.6;
     flex-grow: 1;
+    margin-bottom: 1.5rem;
+}
+
+.project-btn {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.8rem;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+    margin-top: auto;
+}
+
+.project-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4);
+    background: linear-gradient(135deg, #8b5cf6, #6366f1);
 }
 
 /* Internships Section */
